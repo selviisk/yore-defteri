@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sofra Atlası'na eksik bir yemek önerin ya da bir bilgiyi düzeltin.">
+  <title>İletişim · Sofra Atlası</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=JetBrains+Mono:wght@400;500&family=Schibsted+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/ortak.js"></script>
+</head>
+<body>
+  <a class="gorunmez" href="#icerik">İçeriğe geç</a>
+
+  <header class="ust">
+    <div class="kap ust__ic">
+      <a class="logo" href="index.html" aria-label="Sofra Atlası ana sayfa">
+        Sofra<span class="logo__nokta" aria-hidden="true"></span><em>Atlası</em>
+      </a>
+
+      <nav id="ana-menu" class="ana-menu" aria-label="Ana menü">
+        <ul>
+          <li><a href="index.html" data-no="01">Ana sayfa</a></li>
+          <li><a href="yemekler.html" data-no="02">Yemekler</a></li>
+          <li><a href="yoreler.html" data-no="03">Yöreler</a></li>
+          <li><a href="iletisim.html" data-no="04" aria-current="page">İletişim</a></li>
+        </ul>
+      </nav>
+
+      <div class="ust__araclar">
+        <button class="ikon-dugme tema-dugme" type="button" aria-label="Karanlık temaya geç" aria-pressed="false">
+          <svg class="ikon-ay" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          <svg class="ikon-gunes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+        <button class="ikon-dugme menu-dugme" type="button" aria-label="Menüyü aç" aria-controls="ana-menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="icerik">
+    <section class="sayfa-baslik">
+      <div class="kap">
+        <nav class="kirintilar etiket-mono" aria-label="Konum">
+          <ol>
+            <li><a href="index.html">Ana sayfa</a></li>
+            <li aria-current="page">İletişim</li>
+          </ol>
+        </nav>
+        <h1>Sofraya bir <em>tabak</em> daha.</h1>
+        <p class="sayfa-baslik__metin">Atlasta eksik bir yemek mi var, ya da bir bilgiyi farklı mı biliyorsunuz? Formu doldurun, öneriniz bu tarayıcıda saklansın.</p>
+      </div>
+    </section>
+
+    <section class="bolum" aria-label="İletişim formu">
+      <div class="kap iletisim-izgara">
+        <aside class="iletisim-yan">
+          <!-- Çaydanlık maskotu: göz bebekleri imleci ve yazılan metni izler -->
+          <figure id="maskot" class="maskot" aria-hidden="true">
+            <svg viewBox="0 0 220 190">
+              <g class="maskot__buhar">
+                <path d="M30 52c-6-8 6-12 0-22"/>
+                <path d="M18 56c-6-8 6-12 0-22"/>
+                <path d="M42 50c-6-8 6-12 0-22"/>
+              </g>
+              <g class="maskot__govde">
+                <path class="maskot__cizgi maskot__ic" d="M168 92c26-6 34 26 10 44"/>
+                <path class="maskot__cizgi maskot__renk" d="M58 108 26 66c-4-6 4-12 10-8l34 30z"/>
+                <path class="maskot__cizgi maskot__renk" d="M60 82c0-14 22-26 50-26s50 12 50 26c18 10 26 30 22 50-4 24-30 40-72 40s-68-16-72-40c-4-20 4-40 22-50z"/>
+                <path class="maskot__cizgi maskot__kapak" d="M70 78c4-16 80-16 80 0z"/>
+                <circle class="maskot__cizgi maskot__kapak" cx="110" cy="56" r="7"/>
+                <path class="maskot__desen" d="M62 152c30 10 66 10 96 0"/>
+                <path class="maskot__desen" d="M110 140c-8-6-8-14 0-20 8 6 8 14 0 20z"/>
+                <circle class="maskot__goz" cx="88" cy="108" r="13"/>
+                <circle class="maskot__goz" cx="132" cy="108" r="13"/>
+                <g class="maskot__bebek">
+                  <circle cx="88" cy="108" r="6"/>
+                  <circle cx="132" cy="108" r="6"/>
+                </g>
+                <path class="maskot__kas maskot__kas--sol" d="M76 88q12-6 24 0"/>
+                <path class="maskot__kas maskot__kas--sag" d="M120 88q12-6 24 0"/>
+                <ellipse class="maskot__yanak" cx="70" cy="132" rx="8" ry="5"/>
+                <ellipse class="maskot__yanak" cx="150" cy="132" rx="8" ry="5"/>
+                <path id="maskot-agiz" class="maskot__agiz" d="M96 138q14 8 28 0"/>
+              </g>
+            </svg>
+          </figure>
+
+          <h2>Bir öneriniz mi var?</h2>
+          <p>Sofra Atlası büyüyen bir arşiv. Her öneri, bir yörenin unutulmaya yüz tutmuş bir tadını kayda geçirebilir.</p>
+          <ul class="bilgi-listesi">
+            <li><span class="etiket-mono">01</span><span>Eksik bir yöresel yemeği önerin.</span></li>
+            <li><span class="etiket-mono">02</span><span>Tarihçe ya da malzemede bir düzeltme bildirin.</span></li>
+            <li><span class="etiket-mono">03</span><span>Yarım kalan formunuz tarayıcıda taslak olarak saklanır.</span></li>
+          </ul>
+        </aside>
+
+        <div>
+          <div class="form-kart">
+            <form id="oneri-formu" novalidate>
+              <div class="form-izgara">
+                <div class="form-alani">
+                  <label for="ad">Adınız <span class="zorunlu" aria-hidden="true">*</span></label>
+                  <input id="ad" name="ad" class="alan alan--kare" type="text" autocomplete="name" required minlength="2" maxlength="60" aria-describedby="ad-hata">
+                  <div class="alan-alt"><span id="ad-hata" class="hata-mesaji" aria-live="polite"></span></div>
+                </div>
+
+                <div class="form-alani">
+                  <label for="eposta">E-posta <span class="zorunlu" aria-hidden="true">*</span></label>
+                  <input id="eposta" name="eposta" class="alan alan--kare" type="email" autocomplete="email" required maxlength="120" placeholder="ornek@posta.com" aria-describedby="eposta-hata">
+                  <div class="alan-alt"><span id="eposta-hata" class="hata-mesaji" aria-live="polite"></span></div>
+                </div>
+
+                <fieldset class="form-alani form-alani--genis" aria-describedby="konu-hata">
+                  <legend>Konu <span class="zorunlu" aria-hidden="true">*</span></legend>
+                  <div class="secimler">
+                    <label class="secim"><input type="radio" name="konu" value="Yemek önerisi" required><span>Yemek önerisi</span></label>
+                    <label class="secim"><input type="radio" name="konu" value="Bilgi düzeltmesi"><span>Bilgi düzeltmesi</span></label>
+                    <label class="secim"><input type="radio" name="konu" value="Diğer"><span>Diğer</span></label>
+                  </div>
+                  <div class="alan-alt"><span id="konu-hata" class="hata-mesaji" aria-live="polite"></span></div>
+                </fieldset>
+
+                <div class="form-alani">
+                  <label for="yemek-adi">Yemeğin adı <span id="yemek-zorunlu" class="zorunlu" aria-hidden="true" hidden>*</span></label>
+                  <input id="yemek-adi" name="yemekAdi" class="alan alan--kare" type="text" maxlength="60" placeholder="Örn. Hünkâr beğendi" aria-describedby="yemek-adi-hata">
+                  <div class="alan-alt"><span id="yemek-adi-hata" class="hata-mesaji" aria-live="polite"></span></div>
+                </div>
+
+                <div class="form-alani">
+                  <label for="bolge">Yöresi</label>
+                  <select id="bolge" name="bolge" class="alan alan--kare">
+                    <option value="">İsteğe bağlı</option>
+                  </select>
+                  <div class="alan-alt"></div>
+                </div>
+
+                <div class="form-alani form-alani--genis">
+                  <label for="mesaj">Mesajınız <span class="zorunlu" aria-hidden="true">*</span></label>
+                  <textarea id="mesaj" name="mesaj" class="alan" required minlength="20" maxlength="600" placeholder="Yemeğin hikâyesini, malzemelerini ya da düzeltmek istediğiniz bilgiyi yazın." aria-describedby="mesaj-hata mesaj-sayac"></textarea>
+                  <div class="alan-alt">
+                    <span id="mesaj-hata" class="hata-mesaji" aria-live="polite"></span>
+                    <span id="mesaj-sayac" class="karakter-sayaci etiket-mono">0 / 600</span>
+                  </div>
+                </div>
+
+                <div class="form-alani form-alani--genis">
+                  <label class="onay">
+                    <input id="onay" name="onay" type="checkbox" required aria-describedby="onay-hata">
+                    <span>Önerimin Sofra Atlası'nda kaynak gösterilerek kullanılabileceğini kabul ediyorum.</span>
+                  </label>
+                  <div class="alan-alt"><span id="onay-hata" class="hata-mesaji" aria-live="polite"></span></div>
+                </div>
+
+                <div class="form-alt form-alani--genis">
+                  <p id="taslak-notu" class="taslak-notu etiket-mono" aria-live="polite"></p>
+                  <button class="dugme dugme--dolu" type="submit">Öneriyi gönder →</button>
+                </div>
+              </div>
+            </form>
+          </div>
+
+          <div id="basari" class="basari" role="status" tabindex="-1" hidden></div>
+
+          <section id="oneriler" class="bolum--oneriler" aria-labelledby="oneriler-baslik" hidden>
+            <h2 id="oneriler-baslik" class="alt-baslik">Bu tarayıcıdan gönderilenler</h2>
+            <ul id="oneri-listesi" class="oneri-listesi"></ul>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="alt">
+    <div class="kap">
+      <div class="alt__izgara">
+        <p class="alt__marka">Sofra <em>Atlası</em></p>
+        <nav aria-label="Alt menü">
+          <ul>
+            <li><a href="index.html">Ana sayfa</a></li>
+            <li><a href="yemekler.html">Yemekler</a></li>
+            <li><a href="yoreler.html">Yöreler</a></li>
+            <li><a href="iletisim.html">İletişim</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="alt__not etiket-mono">© <span data-yil>2026</span> Sofra Atlası · CEN303 Web Mobil Programlama final projesi</p>
+    </div>
+  </footer>
+
+  <script src="js/form.js" defer></script>
+</body>
+</html>
