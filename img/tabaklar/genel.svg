@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="baslik">
+  <title id="baslik">Boş servis tabağı, çatal ve kaşıkla</title>
+  <circle cx="200" cy="200" r="190" fill="#FBF7F0" stroke="#14110F" stroke-width="3"/>
+  <circle cx="200" cy="200" r="172" fill="none" stroke="#1E4C8F" stroke-width="7" stroke-dasharray="1 13" stroke-linecap="round"/>
+  <circle cx="200" cy="200" r="120" fill="none" stroke="#14110F" stroke-width="1.5" opacity=".25"/>
+  <!-- Çatal -->
+  <path d="M150 120 L150 160 M162 120 L162 160 M174 120 L174 160 M150 160 Q162 176 174 160 M162 168 L162 280" fill="none" stroke="#14110F" stroke-width="5" stroke-linecap="round"/>
+  <!-- Kaşık -->
+  <ellipse cx="238" cy="148" rx="18" ry="28" fill="#E3A03A" stroke="#14110F" stroke-width="3"/>
+  <path d="M238 176 L238 280" stroke="#14110F" stroke-width="5" stroke-linecap="round"/>
+</svg>
