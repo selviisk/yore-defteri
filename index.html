@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Geleneksel Türk yemeklerinin yöresi, tarihçesi, kültürel hikâyesi ve malzemeleri. Tabakları katman katman inceleyin.">
+  <title>Sofra Atlası · Geleneksel Türk Yemekleri Rehberi</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=JetBrains+Mono:wght@400;500&family=Schibsted+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/ortak.js"></script>
+</head>
+<body>
+  <a class="gorunmez" href="#icerik">İçeriğe geç</a>
+
+  <header class="ust">
+    <div class="kap ust__ic">
+      <a class="logo" href="index.html" aria-label="Sofra Atlası ana sayfa">
+        Sofra<span class="logo__nokta" aria-hidden="true"></span><em>Atlası</em>
+      </a>
+
+      <nav id="ana-menu" class="ana-menu" aria-label="Ana menü">
+        <ul>
+          <li><a href="index.html" data-no="01" aria-current="page">Ana sayfa</a></li>
+          <li><a href="yemekler.html" data-no="02">Yemekler</a></li>
+          <li><a href="yoreler.html" data-no="03">Yöreler</a></li>
+          <li><a href="iletisim.html" data-no="04">İletişim</a></li>
+        </ul>
+      </nav>
+
+      <div class="ust__araclar">
+        <button class="ikon-dugme tema-dugme" type="button" aria-label="Karanlık temaya geç" aria-pressed="false">
+          <svg class="ikon-ay" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          <svg class="ikon-gunes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+        <button class="ikon-dugme menu-dugme" type="button" aria-label="Menüyü aç" aria-controls="ana-menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="icerik">
+    <section class="hero">
+      <div class="kap hero__izgara">
+        <div class="hero__yazi">
+          <p class="etiket-mono hero__ust-bilgi">Gastronomi ve kültür rehberi · 7 bölge</p>
+          <h1>Bir tabak, <em>bin yıllık</em> bir hikâye.</h1>
+          <p class="hero__metin">Anadolu'nun sofralarından derlenen geleneksel yemekleri hangi yöreden geldikleri, nasıl ortaya çıktıkları ve hangi malzemelerden oluştuklarıyla keşfedin. Tabakları katman katman inceleyin.</p>
+          <div class="hero__dugmeler">
+            <a class="dugme dugme--dolu" href="#incele">Tabağı incele</a>
+            <a class="dugme" href="yemekler.html">Tüm yemekler</a>
+          </div>
+          <div class="sayaclar">
+            <div class="sayac"><strong data-sayac="yemek">00</strong><span class="etiket-mono">Yemek</span></div>
+            <div class="sayac"><strong data-sayac="bolge">00</strong><span class="etiket-mono">Bölge</span></div>
+            <div class="sayac"><strong data-sayac="isaret">00</strong><span class="etiket-mono">Coğrafi işaret</span></div>
+          </div>
+        </div>
+
+        <figure class="hero__gorsel">
+          <img src="img/yemekler/iskender.jpg" alt="Bakır sahanda domates sosuna bulanmış döner dilimleri ve közlenmiş biberle İskender kebap" width="736" height="736">
+          <span class="cikartma etiket-mono" aria-hidden="true">Röntgen<br>modu</span>
+        </figure>
+      </div>
+    </section>
+
+    <div class="serit" aria-hidden="true">
+      <div class="serit__ic">
+        <span>Bursa'da tereyağı masada dökülür</span>
+        <span>Kayseri'de bir kaşığa kırk mantı sığar</span>
+        <span>Antep'te baklava kırk kattır</span>
+        <span>Erzurum'da şişler yetti diyene kadar gelir</span>
+        <span>Bursa'da tereyağı masada dökülür</span>
+        <span>Kayseri'de bir kaşığa kırk mantı sığar</span>
+        <span>Antep'te baklava kırk kattır</span>
+        <span>Erzurum'da şişler yetti diyene kadar gelir</span>
+      </div>
+    </div>
+
+    <section id="incele" class="bolum" aria-labelledby="incele-baslik">
+      <div class="kap">
+        <div class="bolum__baslik">
+          <h2 id="incele-baslik">Tabağın <em>içini</em> görün.</h2>
+          <p>Bir tabak seçin, üzerindeki noktalara dokunun. Röntgen modunu açtığınızda tabak taranır ve bütün katmanlar etiketlenir.</p>
+        </div>
+
+        <div id="xray-sekmeler" class="sekmeler" role="tablist" aria-label="Öne çıkan tabaklar"></div>
+        <div id="xray-kutu"></div>
+        <div id="xray-alt-bilgi" class="xray__alt-bilgi"></div>
+      </div>
+    </section>
+
+    <section class="bolum" aria-labelledby="yore-baslik">
+      <div class="kap">
+        <div class="bolum__baslik">
+          <h2 id="yore-baslik">Yedi bölge, <em>yedi sofra</em>.</h2>
+          <p>Her bölgenin iklimi, toprağı ve göç hikâyesi sofrasına yansır. Bir bölge seçip o yörenin yemeklerine göz atın.</p>
+        </div>
+        <div id="yore-izgara" class="yore-izgara"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="alt">
+    <div class="kap">
+      <div class="alt__izgara">
+        <p class="alt__marka">Sofra <em>Atlası</em></p>
+        <nav aria-label="Alt menü">
+          <ul>
+            <li><a href="index.html">Ana sayfa</a></li>
+            <li><a href="yemekler.html">Yemekler</a></li>
+            <li><a href="yoreler.html">Yöreler</a></li>
+            <li><a href="iletisim.html">İletişim</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="alt__not etiket-mono">© <span data-yil>2026</span> Sofra Atlası · CEN303 Web Mobil Programlama final projesi</p>
+    </div>
+  </footer>
+
+  <script src="js/xray.js" defer></script>
+  <script src="js/anasayfa.js" defer></script>
+</body>
+</html>
