@@ -30,7 +30,7 @@ function xrayKur(kapsayici, yemek, katmanTurleri) {
   tabak.appendChild(gorsel);
   sahne.appendChild(tabak);
   sahne.appendChild(elemanOlustur("div", "xray__tarama"));
-  sahne.appendChild(elemanOlustur("span", "xray__olcu etiket-mono", "Fotoğraf · " + katmanlar.length + " katman"));
+  sahne.appendChild(elemanOlustur("span", "xray__olcu etiket", "Fotoğraf · " + katmanlar.length + " katman"));
 
   /* --- Noktalar --- */
   const noktalar = katmanlar.map((katman, sira) => {
@@ -67,7 +67,7 @@ function xrayKur(kapsayici, yemek, katmanTurleri) {
   panel.setAttribute("aria-label", yemek.ad + " katman bilgisi");
 
   const panelUst = elemanOlustur("div", "panel__ust");
-  panelUst.appendChild(elemanOlustur("span", "etiket-mono", yemek.il + " · " + yemek.kategori));
+  panelUst.appendChild(elemanOlustur("span", "etiket", yemek.il + " · " + yemek.kategori));
 
   const rontgenDugmesi = elemanOlustur("button", "rontgen-dugme", "Röntgen");
   rontgenDugmesi.type = "button";
@@ -126,7 +126,7 @@ function xrayKur(kapsayici, yemek, katmanTurleri) {
   }
   function bosPaneliGoster() {
     const bos = elemanOlustur("div", "panel__icerik panel__bos");
-    bos.appendChild(elemanOlustur("p", "etiket-mono panel__sayac", katmanlar.length + " katman bulundu"));
+    bos.appendChild(elemanOlustur("p", "etiket panel__sayac", katmanlar.length + " katman bulundu"));
     bos.appendChild(elemanOlustur("h3", null, yemek.ad));
     bos.appendChild(elemanOlustur("p", "panel__aciklama", yemek.ozet));
 
@@ -166,7 +166,7 @@ function xrayKur(kapsayici, yemek, katmanTurleri) {
     const turAdi = tur ? tur.ad : katman.tur;
     icerik.appendChild(elemanOlustur(
       "p",
-      "etiket-mono panel__sayac",
+      "etiket panel__sayac",
       "Katman " + ikiHaneli(sira + 1) + " / " + ikiHaneli(katmanlar.length) + " · " + turAdi
     ));
     icerik.appendChild(elemanOlustur("h3", null, katman.ad));
@@ -180,7 +180,7 @@ function xrayKur(kapsayici, yemek, katmanTurleri) {
     icerik.appendChild(liste);
 
     const not = elemanOlustur("div", "panel__not");
-    not.appendChild(elemanOlustur("span", "etiket-mono", "Tarih notu"));
+    not.appendChild(elemanOlustur("span", "etiket", "Tarih notu"));
     not.appendChild(elemanOlustur("p", null, katman.tarihNotu));
     icerik.appendChild(not);
 

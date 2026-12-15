@@ -32,10 +32,10 @@ async function yorelerBaslat() {
     karo.style.setProperty("--yore-renk", bolge.renk);
     karo.style.setProperty("--karo-yazi", yaziRengiSec(bolge.renk));
 
-    karo.appendChild(elemanOlustur("span", "karo__no etiket-mono", ikiHaneli(sira + 1)));
+    karo.appendChild(elemanOlustur("span", "karo__no etiket", ikiHaneli(sira + 1)));
     const alt = elemanOlustur("span");
     alt.appendChild(elemanOlustur("span", "karo__ad", bolge.ad));
-    alt.appendChild(elemanOlustur("span", "karo__sayi etiket-mono", yemekSayisi + " yemek"));
+    alt.appendChild(elemanOlustur("span", "karo__sayi etiket", yemekSayisi + " yemek"));
     karo.appendChild(alt);
 
     karo.addEventListener("click", () => bolgeyiSec(bolge.id, true));
@@ -90,7 +90,7 @@ function detayUstOlustur(bolge, yemekler, veri) {
   const ust = elemanOlustur("div", "yore-detay__ust");
   const sol = elemanOlustur("div");
   const sira = veri.bolgeler.indexOf(bolge) + 1;
-  sol.appendChild(elemanOlustur("span", "etiket-mono", "Bölge " + ikiHaneli(sira) + " / " + ikiHaneli(veri.bolgeler.length)));
+  sol.appendChild(elemanOlustur("span", "etiket", "Bölge " + ikiHaneli(sira) + " / " + ikiHaneli(veri.bolgeler.length)));
 
   const baslik = elemanOlustur("h2");
   baslik.appendChild(elemanOlustur("span", null, bolge.ad));
@@ -103,7 +103,7 @@ function detayUstOlustur(bolge, yemekler, veri) {
   const isaretSayisi = yemekler.filter((yemek) => yemek.cografiIsaret === true).length;
   [["Yemek", yemekler.length], ["Kategori", kategoriSayisi], ["Coğrafi işaret", isaretSayisi]].forEach(([ad, deger]) => {
     const kutu = elemanOlustur("div");
-    kutu.appendChild(elemanOlustur("dt", "etiket-mono", ad));
+    kutu.appendChild(elemanOlustur("dt", "etiket", ad));
     kutu.appendChild(elemanOlustur("dd", null, ikiHaneli(deger)));
     sayaclar.appendChild(kutu);
   });

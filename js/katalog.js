@@ -3,7 +3,7 @@
    - Arama (input olayı): ad, diğer adlar, il, etiket ve malzemelerde arar
    - Bölge sekmeleri (click) ve kategori seçimi (change) ile süzme
    - Favoriler filtresi ve ızgara / liste görünümü (localStorage)
-   - Adres çubuğundan ?bolge= ve ?q= okunur
+   - Adres çubuğundan ?bolge=, ?kategori= ve ?q= okunur
    ========================================================= */
 
 const GORUNUM_ANAHTARI = "sofra-gorunum";
@@ -24,7 +24,7 @@ async function katalogBaslat() {
   const filtre = {
     metin: adresParametreleri.get("q") || "",
     bolge: adresParametreleri.get("bolge") || "hepsi",
-    kategori: "hepsi",
+    kategori: adresParametreleri.get("kategori") || "hepsi",
     sadeceFavori: false
   };
 
@@ -52,6 +52,10 @@ async function katalogBaslat() {
     secenek.value = kategori;
     kategoriSecimi.appendChild(secenek);
   });
+  if (!veri.kategoriler.includes(filtre.kategori)) {
+    filtre.kategori = "hepsi";
+  }
+  kategoriSecimi.value = filtre.kategori;
 
   /* --- Bölge sekmeleri --- */
   const bolgeSecenekleri = [{ id: "hepsi", ad: "Bütün bölgeler" }].concat(veri.bolgeler);
@@ -168,8 +172,20 @@ async function katalogBaslat() {
     if (filtre.bolge !== "hepsi") {
       parametreler.set("bolge", filtre.bolge);
     }
+    if (filtre.kategori !== "hepsi") {
+      parametreler.set("kategori", filtre.kategori);
+    }
     const sorgu = parametreler.toString();
     history.replaceState(null, "", sorgu ? "?" + sorgu : window.location.pathname);
+
+    // Üstteki kategori şeridinde seçili kategori işaretlenir.
+    document.querySelectorAll(".kategori-serit a").forEach((baglanti) => {
+      if (baglanti.dataset.kategori === filtre.kategori) {
+        baglanti.setAttribute("aria-current", "page");
+      } else {
+        baglanti.removeAttribute("aria-current");
+      }
+    });
   }
 }
 

@@ -14,17 +14,21 @@ async function anaSayfayiBaslat() {
   const xrayKutusu = document.getElementById("xray-kutu");
   const xrayAltBilgi = document.getElementById("xray-alt-bilgi");
   const yoreKutusu = document.getElementById("yore-izgara");
+  const tarifKutusu = document.getElementById("tarif-izgara");
 
+  durumGoster(tarifKutusu, "yukleniyor", "Tarifler yükleniyor…");
   durumGoster(xrayKutusu, "yukleniyor", "Tabaklar hazırlanıyor…");
   durumGoster(yoreKutusu, "yukleniyor", "Yöreler yükleniyor…");
 
   try {
     const veri = await veriyiYukle();
     sayaclariDoldur(veri);
+    tarifleriListele(veri, tarifKutusu);
     oneCikanlariKur(veri, sekmeKutusu, xrayKutusu, xrayAltBilgi);
     yoreleriListele(veri, yoreKutusu);
   } catch (hata) {
     const mesaj = "Veriler yüklenemedi. Sayfayı yenileyip tekrar deneyin. (" + hata.message + ")";
+    durumGoster(tarifKutusu, "hata", mesaj);
     durumGoster(xrayKutusu, "hata", mesaj);
     durumGoster(yoreKutusu, "hata", mesaj);
   }
@@ -58,6 +62,20 @@ function sayaciCalistir(alan, hedef) {
     }
   }
   requestAnimationFrame(adim);
+}
+
+/* ---------- Defterden tarifler ---------- */
+
+// X-Ray bölümünde öne çıkmayan yemeklerden altısı fotoğraflı kart olarak gösterilir.
+function tarifleriListele(veri, kutu) {
+  const kartlar = veri.yemekler
+    .filter((yemek) => !yemek.oneCikan)
+    .slice(0, 6)
+    .map((yemek, sira) => {
+      const bolge = veri.bolgeler.find((b) => b.id === yemek.bolge);
+      return yemekKartiOlustur(yemek, bolge, sira);
+    });
+  kutu.replaceChildren(...kartlar);
 }
 
 /* ---------- Öne çıkan tabaklar ---------- */
@@ -97,7 +115,7 @@ function altBilgiyiDoldur(kutu, yemek, veri) {
   ];
 
   kutu.replaceChildren();
-  bilgiler.forEach((bilgi) => kutu.appendChild(elemanOlustur("span", "etiket-mono", bilgi)));
+  bilgiler.forEach((bilgi) => kutu.appendChild(elemanOlustur("span", "etiket", bilgi)));
 
   const baglanti = elemanOlustur("a", null, "Hikâyenin tamamı →");
   baglanti.href = "yemek.html?id=" + encodeURIComponent(yemek.id);
@@ -117,7 +135,7 @@ function yoreleriListele(veri, kutu) {
     kart.style.setProperty("--yore-renk", bolge.renk);
     kart.style.setProperty("--sira", sira);
 
-    kart.appendChild(elemanOlustur("span", "yore-kart__no etiket-mono", ikiHaneli(sira + 1) + " · " + yemekSayisi + " yemek"));
+    kart.appendChild(elemanOlustur("span", "yore-kart__no etiket", ikiHaneli(sira + 1) + " · " + yemekSayisi + " yemek"));
     kart.appendChild(elemanOlustur("h3", null, bolge.ad));
     kart.appendChild(elemanOlustur("p", null, bolge.ozet));
     kutu.appendChild(kart);

@@ -32,7 +32,7 @@ async function detayBaslat() {
   }
 
   const bolge = veri.bolgeler.find((b) => b.id === yemek.bolge);
-  document.title = yemek.ad + " · Sofra Atlası";
+  document.title = yemek.ad + " · Yöre Defteri";
 
   kok.replaceChildren(
     ustBolumOlustur(yemek, bolge),
@@ -63,7 +63,7 @@ function ustBolumOlustur(yemek, bolge) {
   const kap = elemanOlustur("div", "kap");
 
   /* Kırıntılar */
-  const kirinti = elemanOlustur("nav", "kirintilar etiket-mono");
+  const kirinti = elemanOlustur("nav", "kirintilar etiket");
   kirinti.setAttribute("aria-label", "Konum");
   const liste = elemanOlustur("ol");
   const adimlar = [
@@ -128,7 +128,7 @@ function ustBolumOlustur(yemek, bolge) {
   ];
   bilgiler.forEach(([baslik, deger]) => {
     const satir = elemanOlustur("div");
-    satir.appendChild(elemanOlustur("dt", "etiket-mono", baslik));
+    satir.appendChild(elemanOlustur("dt", "etiket", baslik));
     satir.appendChild(elemanOlustur("dd", null, deger));
     kunye.appendChild(satir);
   });
@@ -184,7 +184,7 @@ function tarihVeHikayeBolumuOlustur(yemek) {
   const cizelge = elemanOlustur("ol", "zaman-cizelgesi");
   yemek.tarihce.forEach((olay) => {
     const madde = elemanOlustur("li");
-    madde.appendChild(elemanOlustur("span", "etiket-mono", olay.donem));
+    madde.appendChild(elemanOlustur("span", "etiket", olay.donem));
     madde.appendChild(elemanOlustur("p", null, olay.metin));
     cizelge.appendChild(madde);
   });
@@ -192,11 +192,11 @@ function tarihVeHikayeBolumuOlustur(yemek) {
 
   /* Hikâye */
   const hikaye = elemanOlustur("article", "hikaye");
-  hikaye.appendChild(elemanOlustur("span", "etiket-mono", "Kültürel hikâye"));
+  hikaye.appendChild(elemanOlustur("span", "etiket", "Kültürel hikâye"));
   hikaye.appendChild(elemanOlustur("h3", null, yemek.kulturelHikaye.baslik));
   hikaye.appendChild(elemanOlustur("p", null, yemek.kulturelHikaye.metin));
   const gelenek = elemanOlustur("div", "hikaye__gelenek");
-  gelenek.appendChild(elemanOlustur("span", "etiket-mono", "Gelenek"));
+  gelenek.appendChild(elemanOlustur("span", "etiket", "Gelenek"));
   gelenek.appendChild(elemanOlustur("p", null, yemek.kulturelHikaye.gelenek));
   hikaye.appendChild(gelenek);
 
@@ -219,7 +219,7 @@ function tarifBolumuOlustur(yemek, veri) {
   malzemeAlani.appendChild(elemanOlustur("h2", "alt-baslik", "Malzemeler"));
 
   const porsiyon = elemanOlustur("div", "porsiyon");
-  const etiket = elemanOlustur("label", "etiket-mono", "Kaç kişilik?");
+  const etiket = elemanOlustur("label", "etiket", "Kaç kişilik?");
   etiket.htmlFor = "porsiyon-alani";
   const porsiyonAlani = elemanOlustur("input", "alan");
   porsiyonAlani.id = "porsiyon-alani";
@@ -227,7 +227,7 @@ function tarifBolumuOlustur(yemek, veri) {
   porsiyonAlani.min = "1";
   porsiyonAlani.max = "40";
   porsiyonAlani.value = yemek.porsiyon;
-  const porsiyonNotu = elemanOlustur("span", "etiket-mono", "Tarif " + yemek.porsiyon + " kişiliktir");
+  const porsiyonNotu = elemanOlustur("span", "etiket", "Tarif " + yemek.porsiyon + " kişiliktir");
   porsiyon.append(etiket, porsiyonAlani, porsiyonNotu);
   malzemeAlani.appendChild(porsiyon);
 
@@ -270,7 +270,7 @@ function tarifBolumuOlustur(yemek, veri) {
   const eslesme = elemanOlustur("div", "eslesme");
   [["Yanında içilir", yemek.eslesme.icecek], ["Yanına yakışır", yemek.eslesme.yanina]].forEach(([baslik, deger]) => {
     const kutu = elemanOlustur("div");
-    kutu.appendChild(elemanOlustur("span", "etiket-mono", baslik));
+    kutu.appendChild(elemanOlustur("span", "etiket", baslik));
     kutu.appendChild(elemanOlustur("strong", null, deger));
     eslesme.appendChild(kutu);
   });
@@ -316,7 +316,7 @@ async function vikipediOzetiniGetir(maddeAdi, kutu) {
     baglanti.target = "_blank";
     baglanti.rel = "noopener noreferrer";
     not.appendChild(baglanti);
-    not.appendChild(elemanOlustur("span", "etiket-mono ansiklopedi__kaynak", "Kaynak: Vikipedi · CC BY-SA 4.0"));
+    not.appendChild(elemanOlustur("span", "etiket ansiklopedi__kaynak", "Kaynak: Vikipedi · CC BY-SA 4.0"));
     kutu.replaceChildren(not);
   } catch (hata) {
     // Ağ hatasında fetch'in kendi mesajı yerine anlaşılır bir mesaj göster.

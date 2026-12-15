@@ -15,12 +15,9 @@ const FAVORI_ANAHTARI = "sofra-favoriler";
 
 // Sayfa çizilmeden önce kayıtlı temayı uygula (beyaz ekran parlamasını önler).
 function kayitliTemayiGetir() {
+  // Sitenin asıl görünümü lacivert temadır; açık tema (defter kağıdı) isteğe bağlıdır.
   const kayitli = localStorage.getItem(TEMA_ANAHTARI);
-  if (kayitli === "acik" || kayitli === "karanlik") {
-    return kayitli;
-  }
-  const sistemKaranlik = window.matchMedia("(prefers-color-scheme: dark)").matches;
-  return sistemKaranlik ? "karanlik" : "acik";
+  return kayitli === "acik" ? "acik" : "karanlik";
 }
 
 function temayiUygula(tema) {
@@ -49,7 +46,7 @@ function temayiDegistir(olay, dugme) {
 
   const dalga = document.createElement("div");
   dalga.className = "tema-dalga";
-  dalga.style.setProperty("--dalga-renk", yeniTema === "karanlik" ? "#0F0D0B" : "#F3ECDF");
+  dalga.style.setProperty("--dalga-renk", yeniTema === "karanlik" ? "#1C2F48" : "#F3ECDF");
   dalga.style.setProperty("--dalga-x", olay.clientX + "px");
   dalga.style.setProperty("--dalga-y", olay.clientY + "px");
   document.body.appendChild(dalga);
@@ -204,7 +201,7 @@ function yemekKartiOlustur(yemek, bolge, sira, favoriDegisince) {
 
   /* Metin alanı */
   const govde = elemanOlustur("div", "yemek-kart__govde");
-  govde.appendChild(elemanOlustur("span", "etiket-mono yemek-kart__yore", yemek.il + (bolge ? " · " + bolge.ad : "")));
+  govde.appendChild(elemanOlustur("span", "etiket yemek-kart__yore", yemek.il + (bolge ? " · " + bolge.ad : "")));
 
   const baslik = elemanOlustur("h3");
   const baglanti = elemanOlustur("a", "yemek-kart__baglanti", yemek.ad);
@@ -214,7 +211,7 @@ function yemekKartiOlustur(yemek, bolge, sira, favoriDegisince) {
 
   govde.appendChild(elemanOlustur("p", "yemek-kart__ozet", yemek.ozet));
 
-  const meta = elemanOlustur("ul", "yemek-kart__meta etiket-mono");
+  const meta = elemanOlustur("ul", "yemek-kart__meta etiket");
   meta.appendChild(elemanOlustur("li", null, (yemek.sure.hazirlikDk + yemek.sure.pismeDk) + " dk"));
   meta.appendChild(elemanOlustur("li", null, yemek.porsiyon + " kişilik"));
   const zorluk = elemanOlustur("li", "zorluk", zorlukMetni(yemek.zorluk));

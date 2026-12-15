@@ -238,7 +238,7 @@ function formuBaslat() {
 
     const maddeler = oneriler.slice().reverse().slice(0, 5).map((oneri) => {
       const madde = elemanOlustur("li", "oneri");
-      const ust = elemanOlustur("div", "oneri__ust etiket-mono");
+      const ust = elemanOlustur("div", "oneri__ust etiket");
       ust.appendChild(elemanOlustur("span", null, oneri.konu + (oneri.bolge ? " · " + oneri.bolge : "")));
       ust.appendChild(elemanOlustur("time", null, new Date(oneri.tarih).toLocaleDateString("tr-TR", { day: "numeric", month: "long", year: "numeric" })));
       ust.lastChild.dateTime = oneri.tarih;
