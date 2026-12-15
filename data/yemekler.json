@@ -3593,6 +3593,310 @@
           "url": "https://tr.wikipedia.org/wiki/Karalahana_çorbası"
         }
       ]
+    },
+    {
+      "id": "laz-boregi",
+      "ad": "Laz Böreği",
+      "digerAdlari": [
+        "Rize Laz böreği",
+        "Muhallebili börek"
+      ],
+      "kategori": "Tatlı",
+      "bolge": "karadeniz",
+      "il": "Rize",
+      "donem": "Geleneksel",
+      "cografiIsaret": null,
+      "oneCikan": false,
+      "zorluk": 4,
+      "sure": {
+        "hazirlikDk": 40,
+        "pismeDk": 45
+      },
+      "porsiyon": 8,
+      "etiketler": [
+        "yufka",
+        "muhallebi",
+        "şerbet"
+      ],
+      "ozet": "İnce yufka katlarının arasına muhallebi serilip fırınlanan, üzerine hafif şerbet dökülen Rize'nin tatlı böreği.",
+      "tarihce": [
+        {
+          "donem": "Geleneksel",
+          "metin": "Karadeniz'de bol bulunan süt ve tereyağı, ince açılan yufkayla birleşerek börek ile tatlı arasında bir lezzete dönüştü."
+        },
+        {
+          "donem": "Günümüz",
+          "metin": "Rize'de pastanelerin ve bayram sofralarının vazgeçilmezi olan Laz böreği, bugün Türkiye'nin her yerinde bilinir."
+        }
+      ],
+      "kulturelHikaye": {
+        "baslik": "Hem börek hem tatlı",
+        "metin": "Adında börek geçse de Laz böreği tatlıdır. Yufkanın çıtırlığı ile muhallebinin yumuşaklığı aynı dilimde buluşur.",
+        "gelenek": "Rize'de Laz böreği çoğunlukla demli bir Rize çayıyla birlikte ikram edilir."
+      },
+      "malzemeler": [
+        {
+          "ad": "Baklavalık yufka",
+          "miktar": 500,
+          "birim": "g",
+          "grup": "hamur"
+        },
+        {
+          "ad": "Süt",
+          "miktar": 1,
+          "birim": "litre",
+          "grup": "sut"
+        },
+        {
+          "ad": "İrmik ve un",
+          "miktar": 4,
+          "birim": "yemek kaşığı",
+          "grup": "hamur"
+        },
+        {
+          "ad": "Tereyağı",
+          "miktar": 150,
+          "birim": "g",
+          "grup": "sut"
+        },
+        {
+          "ad": "Şeker",
+          "miktar": 2,
+          "birim": "su bardağı",
+          "grup": "tatli"
+        },
+        {
+          "ad": "Fındık içi",
+          "miktar": 2,
+          "birim": "yemek kaşığı",
+          "grup": "kuruyemis"
+        }
+      ],
+      "yapilisOzu": [
+        "Süt, şeker, irmik ve unla koyu bir muhallebi pişirilir.",
+        "Yufkaların yarısı tereyağı sürülerek tepsiye serilir.",
+        "Ilık muhallebi yufkaların üzerine yayılır.",
+        "Kalan yufkalar yağlanarak üste kapatılır ve dilimlenir.",
+        "Kızarana kadar pişirilip ılık şerbet dökülür."
+      ],
+      "tabak": {
+        "gorsel": "img/yemekler/laz-boregi.jpg",
+        "alt": "Mavi desenli tabakta kat kat çıtır yufkalı ve kalın muhallebili bir dilim Laz böreği",
+        "katmanlar": [
+          {
+            "id": "ust-yufka",
+            "ad": "Çıtır yufka",
+            "tur": "hamur",
+            "konum": {
+              "x": 75,
+              "y": 34
+            },
+            "etiket": "sol",
+            "malzemeler": [
+              "Baklavalık yufka",
+              "Tereyağı"
+            ],
+            "aciklama": "Tereyağı sürülen ince yufkalar fırında altın rengini alır ve çıtırlaşır.",
+            "tarihNotu": "Karadeniz'de yufkayı ince açmak bir ustalık göstergesidir."
+          },
+          {
+            "id": "muhallebi",
+            "ad": "Muhallebi",
+            "tur": "sut",
+            "konum": {
+              "x": 28,
+              "y": 55
+            },
+            "etiket": "sag",
+            "malzemeler": [
+              "Süt",
+              "İrmik",
+              "Un",
+              "Şeker"
+            ],
+            "aciklama": "Koyu kıvamlı muhallebi, böreğin yumuşak ve serin iç katmanıdır.",
+            "tarihNotu": "Yörenin bol sütü bu tatlının çıkış noktasıdır."
+          },
+          {
+            "id": "findik",
+            "ad": "Fındık",
+            "tur": "kuruyemis",
+            "konum": {
+              "x": 48,
+              "y": 16
+            },
+            "etiket": "sag",
+            "malzemeler": [
+              "Fındık içi"
+            ],
+            "aciklama": "Üste serpilen fındık hafif bir çıtırlık katar.",
+            "tarihNotu": "Fındık, Rize ve çevresinin en önemli ürünlerinden biridir."
+          },
+          {
+            "id": "serbet",
+            "ad": "Şerbet",
+            "tur": "tatli",
+            "konum": {
+              "x": 62,
+              "y": 64
+            },
+            "etiket": "sol",
+            "malzemeler": [
+              "Şeker",
+              "Su"
+            ],
+            "aciklama": "Hafif şerbet alt katlara iner ve böreği nemli tutar.",
+            "tarihNotu": "Laz böreğinin şerbeti baklavanınkinden daha hafiftir."
+          }
+        ]
+      },
+      "eslesme": {
+        "icecek": "Rize çayı",
+        "yanina": "Sade"
+      },
+      "vikipedi": "Laz_böreği",
+      "kaynaklar": [
+        {
+          "baslik": "Vikipedi: Laz böreği",
+          "url": "https://tr.wikipedia.org/wiki/Laz_böreği"
+        }
+      ]
+    },
+    {
+      "id": "murtuga",
+      "ad": "Murtuğa",
+      "digerAdlari": [
+        "Van murtuğası"
+      ],
+      "kategori": "Kahvaltılık",
+      "bolge": "doguanadolu",
+      "il": "Van",
+      "donem": "Geleneksel",
+      "cografiIsaret": null,
+      "oneCikan": false,
+      "zorluk": 2,
+      "sure": {
+        "hazirlikDk": 5,
+        "pismeDk": 15
+      },
+      "porsiyon": 2,
+      "etiketler": [
+        "tereyağı",
+        "un",
+        "yumurta"
+      ],
+      "ozet": "Tereyağında kavrulan unun yumurtayla buluştuğu, Van kahvaltı sofralarının sıcak ve doyurucu tavası.",
+      "tarihce": [
+        {
+          "donem": "Geleneksel",
+          "metin": "Uzun ve sert kışların yaşandığı Van'da, evde her zaman bulunan un, yağ ve yumurtayla sabahları hızla hazırlanan bir yemek olarak ortaya çıktı."
+        },
+        {
+          "donem": "Günümüz",
+          "metin": "Zengin Van kahvaltısının sıcak tabaklarından biri olarak kahvaltı salonlarında da sunuluyor."
+        }
+      ],
+      "kulturelHikaye": {
+        "baslik": "Kış sabahının yakıtı",
+        "metin": "Murtuğa, soğuk sabahlarda güne enerjik başlamak için yenir; azıcık malzemeyle kalabalık bir sofrayı doyurur.",
+        "gelenek": "Bakır sahanda, sahandan doğrudan ekmekle yenir."
+      },
+      "malzemeler": [
+        {
+          "ad": "Tereyağı",
+          "miktar": 3,
+          "birim": "yemek kaşığı",
+          "grup": "sut"
+        },
+        {
+          "ad": "Un",
+          "miktar": 4,
+          "birim": "yemek kaşığı",
+          "grup": "hamur"
+        },
+        {
+          "ad": "Yumurta",
+          "miktar": 3,
+          "birim": "adet",
+          "grup": "sut"
+        },
+        {
+          "ad": "Tuz",
+          "miktar": 1,
+          "birim": "tutam",
+          "grup": "baharat"
+        }
+      ],
+      "yapilisOzu": [
+        "Tereyağı bakır sahanda eritilir.",
+        "Un eklenip kokusu çıkana ve rengi dönene kadar kavrulur.",
+        "Yumurtalar kırılıp hızla karıştırılır.",
+        "Yumurta pişip un topaklanınca ocaktan alınır.",
+        "Sıcak olarak sahanda servis edilir."
+      ],
+      "tabak": {
+        "gorsel": "img/yemekler/murtuga.jpg",
+        "alt": "Bakır sahanda tereyağında kavrulmuş un ve yumurtayla hazırlanmış murtuğa",
+        "katmanlar": [
+          {
+            "id": "un-yumurta",
+            "ad": "Kavrulmuş un ve yumurta",
+            "tur": "hamur",
+            "konum": {
+              "x": 55,
+              "y": 56
+            },
+            "etiket": "sol",
+            "malzemeler": [
+              "Un",
+              "Yumurta"
+            ],
+            "aciklama": "Tereyağında kavrulan un yumurtayla topaklanarak murtuğanın dokusunu oluşturur.",
+            "tarihNotu": "Unun iyi kavrulması murtuğanın kokusunu belirler."
+          },
+          {
+            "id": "tereyagi",
+            "ad": "Tereyağı",
+            "tur": "sut",
+            "konum": {
+              "x": 26,
+              "y": 44
+            },
+            "etiket": "sag",
+            "malzemeler": [
+              "Tereyağı"
+            ],
+            "aciklama": "Murtuğanın bütün lezzeti tereyağından gelir.",
+            "tarihNotu": "Van'ın yayla tereyağı bu tabağın asıl yıldızıdır."
+          },
+          {
+            "id": "sahan",
+            "ad": "Bakır sahan",
+            "tur": "ekipman",
+            "konum": {
+              "x": 90,
+              "y": 33
+            },
+            "etiket": "sol",
+            "malzemeler": [
+              "Bakır sahan"
+            ],
+            "aciklama": "Bakır sahan ısıyı eşit dağıtır ve yemeği sıcak tutar.",
+            "tarihNotu": "Van kahvaltısında sıcak yemekler sahanında masaya gelir."
+          }
+        ]
+      },
+      "eslesme": {
+        "icecek": "Çay",
+        "yanina": "Otlu peynir ve bal-kaymak"
+      },
+      "vikipedi": "Murtuğa",
+      "kaynaklar": [
+        {
+          "baslik": "Vikipedi: Murtuğa",
+          "url": "https://tr.wikipedia.org/wiki/Murtuğa"
+        }
+      ]
     }
   ]
 }
