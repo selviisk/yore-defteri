@@ -1,6 +1,6 @@
 {
   "surum": "1.0",
-  "guncelleme": "2026-12-12",
+  "guncelleme": "2026-12-15",
   "bolgeler": [
     {
       "id": "marmara",
@@ -2648,6 +2648,949 @@
         {
           "baslik": "Vikipedi: Perde pilavı",
           "url": "https://tr.wikipedia.org/wiki/Perde_pilavı"
+        }
+      ]
+    },
+    {
+      "id": "ayran-asi",
+      "ad": "Ayran Aşı Çorbası",
+      "digerAdlari": [
+        "Ayran aşı",
+        "Soğuk yayla çorbası"
+      ],
+      "kategori": "Çorba",
+      "bolge": "doguanadolu",
+      "il": "Erzurum",
+      "donem": "Geleneksel yayla yemeği",
+      "cografiIsaret": null,
+      "oneCikan": false,
+      "zorluk": 2,
+      "sure": {
+        "hazirlikDk": 20,
+        "pismeDk": 40
+      },
+      "porsiyon": 6,
+      "etiketler": [
+        "yoğurt",
+        "dövme",
+        "yayla"
+      ],
+      "ozet": "Dövme buğday ve nohudun yoğurtla buluştuğu, yazın soğuk, kışın ılık içilen serinletici yayla çorbası.",
+      "tarihce": [
+        {
+          "donem": "Yayla",
+          "metin": "Hayvancılığın yaygın olduğu Doğu Anadolu yaylalarında bol bulunan yoğurt, buğdayla birleşerek hem doyurucu hem serinletici bir öğüne dönüştü."
+        },
+        {
+          "donem": "Günümüz",
+          "metin": "Ayran aşı bugün de yaz sofralarında soğuk olarak, ayran yerine içilen bir çorba gibi sunulur."
+        }
+      ],
+      "kulturelHikaye": {
+        "baslik": "Yaz sıcağında bir kase serinlik",
+        "metin": "Tarladan ya da yayladan dönenlere ikram edilen ayran aşı, susuzluğu da açlığı da aynı kasede giderir.",
+        "gelenek": "Pişen buğday ve nohut iyice soğutulduktan sonra yoğurda karıştırılır; sıcakken karıştırılırsa yoğurt kesilir."
+      },
+      "malzemeler": [
+        {
+          "ad": "Dövme buğday",
+          "miktar": 1,
+          "birim": "su bardağı",
+          "grup": "hamur"
+        },
+        {
+          "ad": "Haşlanmış nohut",
+          "miktar": 1,
+          "birim": "su bardağı",
+          "grup": "sebze"
+        },
+        {
+          "ad": "Süzme yoğurt",
+          "miktar": 750,
+          "birim": "g",
+          "grup": "sut"
+        },
+        {
+          "ad": "Taze nane ve dereotu",
+          "miktar": 1,
+          "birim": "demet",
+          "grup": "sebze"
+        },
+        {
+          "ad": "Kuru nane",
+          "miktar": 1,
+          "birim": "yemek kaşığı",
+          "grup": "baharat"
+        }
+      ],
+      "yapilisOzu": [
+        "Dövme buğday bir gece önceden ıslatılıp yumuşayana kadar haşlanır.",
+        "Nohut ayrıca haşlanır ve buğdaya eklenir.",
+        "Karışım tamamen soğumaya bırakılır.",
+        "Yoğurt suyla açılıp çırpılır, buğday ve nohut eklenir.",
+        "Doğranmış nane ve dereotuyla soğuk servis edilir."
+      ],
+      "tabak": {
+        "gorsel": "img/yemekler/ayran-asi.jpg",
+        "alt": "Tahta kaşıkla servis edilen, nohutlu ve taze otlu soğuk ayran aşı çorbası kasesi",
+        "katmanlar": [
+          {
+            "id": "yogurt",
+            "ad": "Yoğurt",
+            "tur": "sut",
+            "konum": {
+              "x": 22,
+              "y": 62
+            },
+            "etiket": "sag",
+            "malzemeler": [
+              "Süzme yoğurt",
+              "Su",
+              "Tuz"
+            ],
+            "aciklama": "Çorbanın gövdesi suyla açılmış yoğurttur; kıvamı ayrandan koyu, yoğurttan açıktır.",
+            "tarihNotu": "Yoğurt, yayla hayvancılığının sofraya en çok taşıdığı üründür."
+          },
+          {
+            "id": "bugday-nohut",
+            "ad": "Dövme ve nohut",
+            "tur": "hamur",
+            "konum": {
+              "x": 32,
+              "y": 15
+            },
+            "etiket": "sag",
+            "malzemeler": [
+              "Dövme buğday",
+              "Nohut"
+            ],
+            "aciklama": "Haşlanıp soğutulan buğday ve nohut çorbaya tok tutan dokusunu verir.",
+            "tarihNotu": "Dövme, buğdayın taş dibekte kabuğundan ayrılmasıyla elde edilir."
+          },
+          {
+            "id": "otlar",
+            "ad": "Taze otlar",
+            "tur": "sebze",
+            "konum": {
+              "x": 56,
+              "y": 42
+            },
+            "etiket": "sol",
+            "malzemeler": [
+              "Taze nane",
+              "Dereotu",
+              "Reyhan"
+            ],
+            "aciklama": "Servisten hemen önce eklenen otlar çorbaya ferahlık katar.",
+            "tarihNotu": "Yaylada toplanan yabani otlar da aynı amaçla kullanılır."
+          }
+        ]
+      },
+      "eslesme": {
+        "icecek": "Soğuk su",
+        "yanina": "Lavaş ve yeşil biber"
+      },
+      "vikipedi": "Ayran_çorbası",
+      "kaynaklar": [
+        {
+          "baslik": "Vikipedi: Ayran çorbası",
+          "url": "https://tr.wikipedia.org/wiki/Ayran_çorbası"
+        }
+      ]
+    },
+    {
+      "id": "ankara-tava",
+      "ad": "Ankara Tava",
+      "digerAdlari": [
+        "Tava",
+        "Ankara usulü kuzu tava"
+      ],
+      "kategori": "Ana yemek",
+      "bolge": "icanadolu",
+      "il": "Ankara",
+      "donem": "Geleneksel düğün yemeği",
+      "cografiIsaret": null,
+      "oneCikan": false,
+      "zorluk": 4,
+      "sure": {
+        "hazirlikDk": 30,
+        "pismeDk": 150
+      },
+      "porsiyon": 6,
+      "etiketler": [
+        "kuzu",
+        "fırın",
+        "arpa şehriye"
+      ],
+      "ozet": "Kuzu inciklerinin arpa şehriye pilavının üzerinde fırında ağır ağır piştiği, Ankara'nın düğün ve bayram tepsisi.",
+      "tarihce": [
+        {
+          "donem": "Geleneksel",
+          "metin": "Ankara ve çevresinde düğün, nişan ve bayram sofralarının baş yemeği olarak mahalle fırınlarında pişirildi."
+        },
+        {
+          "donem": "Günümüz",
+          "metin": "Ev fırınlarına taşınan tava, bugün de kalabalık sofraların ve özel günlerin yemeği olmayı sürdürüyor."
+        }
+      ],
+      "kulturelHikaye": {
+        "baslik": "Fırına giden tepsi",
+        "metin": "Evlerde hazırlanan tepsiler sabah erkenden mahalle fırınına götürülür, öğle yemeğine kadar odun ateşinde pişmeye bırakılırdı.",
+        "gelenek": "Tepsinin ortasına konan en büyük incik, sofranın büyüğüne ikram edilir."
+      },
+      "malzemeler": [
+        {
+          "ad": "Kuzu incik",
+          "miktar": 6,
+          "birim": "adet",
+          "grup": "et"
+        },
+        {
+          "ad": "Arpa şehriye",
+          "miktar": 2,
+          "birim": "su bardağı",
+          "grup": "hamur"
+        },
+        {
+          "ad": "Domates salçası",
+          "miktar": 2,
+          "birim": "yemek kaşığı",
+          "grup": "sos"
+        },
+        {
+          "ad": "Tereyağı",
+          "miktar": 50,
+          "birim": "g",
+          "grup": "sut"
+        },
+        {
+          "ad": "Sıcak et suyu",
+          "miktar": 4,
+          "birim": "su bardağı",
+          "grup": "sos"
+        }
+      ],
+      "yapilisOzu": [
+        "İncikler tuzlanıp tepside fırında ön pişirmeye alınır.",
+        "Arpa şehriye tereyağında kavrulur, salça eklenir.",
+        "Şehriye tepsiye yayılır, incikler üzerine dizilir.",
+        "Sıcak et suyu eklenip tepsi folyoyla kapatılır.",
+        "Et kemikten ayrılana kadar kısık fırında pişirilir."
+      ],
+      "tabak": {
+        "gorsel": "img/yemekler/ankara-tava.jpg",
+        "alt": "Salçalı arpa şehriye pilavı üzerinde fırında pişmiş kemikli kuzu incikleri",
+        "katmanlar": [
+          {
+            "id": "incik",
+            "ad": "Kuzu incik",
+            "tur": "et",
+            "konum": {
+              "x": 57,
+              "y": 44
+            },
+            "etiket": "sol",
+            "malzemeler": [
+              "Kuzu incik",
+              "Tuz",
+              "Karabiber"
+            ],
+            "aciklama": "Kemikli incik uzun pişince yumuşar ve suyunu altındaki pilava bırakır.",
+            "tarihNotu": "Ankara'nın bozkır kuzusu, yemeğin ününün kaynağı sayılır."
+          },
+          {
+            "id": "kemik",
+            "ad": "Kemik",
+            "tur": "et",
+            "konum": {
+              "x": 14,
+              "y": 66
+            },
+            "etiket": "sag",
+            "malzemeler": [
+              "İncik kemiği"
+            ],
+            "aciklama": "Kemik pişme boyunca pilava derin bir et lezzeti verir.",
+            "tarihNotu": "Tavada et, kemiğinden kolayca ayrılıyorsa yemek hazır demektir."
+          },
+          {
+            "id": "pilav",
+            "ad": "Arpa şehriye pilavı",
+            "tur": "hamur",
+            "konum": {
+              "x": 66,
+              "y": 82
+            },
+            "etiket": "sol",
+            "malzemeler": [
+              "Arpa şehriye",
+              "Tereyağı",
+              "Et suyu"
+            ],
+            "aciklama": "Kavrulan şehriye, etin suyunu emerek fırında pilava dönüşür.",
+            "tarihNotu": "Bazı evlerde şehriye yerine pirinç pilavı kullanılır."
+          },
+          {
+            "id": "salca",
+            "ad": "Salça ve tereyağı",
+            "tur": "sos",
+            "konum": {
+              "x": 30,
+              "y": 80
+            },
+            "etiket": "sag",
+            "malzemeler": [
+              "Domates salçası",
+              "Tereyağı"
+            ],
+            "aciklama": "Salça pilava rengini, tereyağı da parlaklığını verir.",
+            "tarihNotu": "Tepsinin kenarında kızaran pilav en çok kapışılan kısımdır."
+          }
+        ]
+      },
+      "eslesme": {
+        "icecek": "Ayran",
+        "yanina": "Cacık ve turşu"
+      },
+      "vikipedi": "Ankara",
+      "kaynaklar": [
+        {
+          "baslik": "Vikipedi: Ankara",
+          "url": "https://tr.wikipedia.org/wiki/Ankara"
+        }
+      ]
+    },
+    {
+      "id": "kunefe",
+      "ad": "Hatay Künefesi",
+      "digerAdlari": [
+        "Künefe",
+        "Antakya künefesi"
+      ],
+      "kategori": "Tatlı",
+      "bolge": "akdeniz",
+      "il": "Hatay",
+      "donem": "Geleneksel",
+      "cografiIsaret": null,
+      "oneCikan": false,
+      "zorluk": 3,
+      "sure": {
+        "hazirlikDk": 20,
+        "pismeDk": 15
+      },
+      "porsiyon": 4,
+      "etiketler": [
+        "tel kadayıf",
+        "peynir",
+        "şerbet"
+      ],
+      "ozet": "İki kat tel kadayıfın arasında eriyen tuzsuz peynir, üstünde sıcak şerbet ve fıstık: Hatay'ın sıcak yenen tatlısı.",
+      "tarihce": [
+        {
+          "donem": "Geleneksel",
+          "metin": "Künefe, Doğu Akdeniz ve Arap mutfaklarıyla ortak bir tatlıdır. Hatay'da tel kadayıf ve yöreye özgü tuzsuz peynirle bugünkü biçimini aldı."
+        },
+        {
+          "donem": "Günümüz",
+          "metin": "Hatay künefesi bugün Türkiye'nin her yerinde bilinir; yine de en iyisinin Antakya'da yendiği söylenir."
+        }
+      ],
+      "kulturelHikaye": {
+        "baslik": "Sıcak sıcak, tepsiden",
+        "metin": "Künefe bekletilmez. Küçük bakır tepsilerde ocakta pişer ve peyniri uzarken masaya gelir.",
+        "gelenek": "Hatay'da künefe çoğu zaman yemekten sonra değil, ayrıca künefeci dükkânlarında yenir."
+      },
+      "malzemeler": [
+        {
+          "ad": "Tel kadayıf",
+          "miktar": 250,
+          "birim": "g",
+          "grup": "hamur"
+        },
+        {
+          "ad": "Tuzsuz künefe peyniri",
+          "miktar": 200,
+          "birim": "g",
+          "grup": "sut"
+        },
+        {
+          "ad": "Tereyağı",
+          "miktar": 100,
+          "birim": "g",
+          "grup": "sut"
+        },
+        {
+          "ad": "Şeker",
+          "miktar": 1,
+          "birim": "su bardağı",
+          "grup": "tatli"
+        },
+        {
+          "ad": "Toz Antep fıstığı",
+          "miktar": 3,
+          "birim": "yemek kaşığı",
+          "grup": "kuruyemis"
+        }
+      ],
+      "yapilisOzu": [
+        "Şeker ve su kaynatılıp limonla şerbet yapılır ve soğutulur.",
+        "Tel kadayıf eritilmiş tereyağıyla harmanlanır.",
+        "Kadayıfın yarısı tepsiye bastırılır, üzerine peynir serilir.",
+        "Kalan kadayıf üste kapatılır, iki yüzü ocakta kızartılır.",
+        "Sıcak künefeye soğuk şerbet dökülür, fıstık serpilir."
+      ],
+      "tabak": {
+        "gorsel": "img/yemekler/kunefe.jpg",
+        "alt": "Tepsiden kaldırılan dilimden peyniri uzayan, üzeri toz fıstıklı Hatay künefesi",
+        "katmanlar": [
+          {
+            "id": "kadayif",
+            "ad": "Tel kadayıf",
+            "tur": "hamur",
+            "konum": {
+              "x": 18,
+              "y": 74
+            },
+            "etiket": "sag",
+            "malzemeler": [
+              "Tel kadayıf",
+              "Tereyağı"
+            ],
+            "aciklama": "Tereyağıyla harmanlanan kadayıf ocakta kızarıp çıtır bir kabuk olur.",
+            "tarihNotu": "Tel kadayıf, ince akıtılan hamurun sıcak sac üzerinde pişirilmesiyle yapılır."
+          },
+          {
+            "id": "peynir",
+            "ad": "Künefe peyniri",
+            "tur": "sut",
+            "konum": {
+              "x": 66,
+              "y": 74
+            },
+            "etiket": "sol",
+            "malzemeler": [
+              "Tuzsuz künefe peyniri"
+            ],
+            "aciklama": "Tuzsuz peynir ısınınca erir ve dilim kaldırılınca uzar.",
+            "tarihNotu": "Hatay'ın tuzsuz peyniri künefenin olmazsa olmazıdır."
+          },
+          {
+            "id": "fistik",
+            "ad": "Antep fıstığı",
+            "tur": "kuruyemis",
+            "konum": {
+              "x": 30,
+              "y": 63
+            },
+            "etiket": "sag",
+            "malzemeler": [
+              "Toz Antep fıstığı"
+            ],
+            "aciklama": "Üste serpilen fıstık renk ve hafif bir tuzluluk katar.",
+            "tarihNotu": "Fıstık komşu Gaziantep'ten gelir."
+          },
+          {
+            "id": "serbet",
+            "ad": "Şerbet",
+            "tur": "tatli",
+            "konum": {
+              "x": 52,
+              "y": 10
+            },
+            "etiket": "sol",
+            "malzemeler": [
+              "Şeker",
+              "Su",
+              "Limon"
+            ],
+            "aciklama": "Soğuk şerbet sıcak künefeye dökülür; böylece kadayıf hamurlaşmaz.",
+            "tarihNotu": "Kuralı basittir: tatlı sıcaksa şerbet soğuk olur."
+          }
+        ]
+      },
+      "eslesme": {
+        "icecek": "Türk kahvesi",
+        "yanina": "Sade dondurma"
+      },
+      "vikipedi": "Künefe",
+      "kaynaklar": [
+        {
+          "baslik": "Vikipedi: Künefe",
+          "url": "https://tr.wikipedia.org/wiki/Künefe"
+        }
+      ]
+    },
+    {
+      "id": "yaprak-sarma",
+      "ad": "Zeytinyağlı Yaprak Sarma",
+      "digerAdlari": [
+        "Yalancı dolma",
+        "Asma yaprağı sarması"
+      ],
+      "kategori": "Zeytinyağlı",
+      "bolge": "ege",
+      "il": "Ege geneli",
+      "donem": "Osmanlı mutfağı",
+      "cografiIsaret": null,
+      "oneCikan": false,
+      "zorluk": 4,
+      "sure": {
+        "hazirlikDk": 60,
+        "pismeDk": 45
+      },
+      "porsiyon": 8,
+      "etiketler": [
+        "asma yaprağı",
+        "zeytinyağı",
+        "pirinç"
+      ],
+      "ozet": "Asma yaprağına parmak inceliğinde sarılan baharatlı pirincin zeytinyağında pişip soğuk sunulduğu Ege klasiği.",
+      "tarihce": [
+        {
+          "donem": "Osmanlı",
+          "metin": "Sarma ve dolmalar Osmanlı saray mutfağında geniş bir aile oluşturdu. Etsiz olanlara, gerçek dolmanın eti olmadığı için 'yalancı' dendi."
+        },
+        {
+          "donem": "Günümüz",
+          "metin": "Bağcılığın yaygın olduğu Ege'de taze asma yaprağı bahar aylarında toplanıp salamura edilir, yıl boyu kullanılır."
+        }
+      ],
+      "kulturelHikaye": {
+        "baslik": "İnce sarmak bir ustalık işi",
+        "metin": "Ege'de bir evin sarmasının ne kadar ince olduğu, o evin mutfağının ölçüsü sayılır.",
+        "gelenek": "Sarma tencereye sıkıca dizilir, üzerine ters bir tabak kapatılarak pişerken açılması önlenir."
+      },
+      "malzemeler": [
+        {
+          "ad": "Asma yaprağı",
+          "miktar": 50,
+          "birim": "adet",
+          "grup": "sebze"
+        },
+        {
+          "ad": "Pirinç",
+          "miktar": 2,
+          "birim": "su bardağı",
+          "grup": "hamur"
+        },
+        {
+          "ad": "Kuru soğan",
+          "miktar": 3,
+          "birim": "adet",
+          "grup": "sebze"
+        },
+        {
+          "ad": "Zeytinyağı",
+          "miktar": 1,
+          "birim": "su bardağı",
+          "grup": "sos"
+        },
+        {
+          "ad": "Kuş üzümü ve dolmalık fıstık",
+          "miktar": 2,
+          "birim": "yemek kaşığı",
+          "grup": "kuruyemis"
+        },
+        {
+          "ad": "Limon",
+          "miktar": 1,
+          "birim": "adet",
+          "grup": "sebze"
+        }
+      ],
+      "yapilisOzu": [
+        "Soğan zeytinyağında kavrulur, fıstık ve pirinç eklenir.",
+        "Kuş üzümü, nane ve baharatlar katılıp iç hazırlanır.",
+        "Yapraklara az iç konup parmak inceliğinde sarılır.",
+        "Sarmalar tencereye sıkıca dizilir, su ve limon eklenir.",
+        "Kısık ateşte pişirilip tencerede soğutulur."
+      ],
+      "tabak": {
+        "gorsel": "img/yemekler/yaprak-sarma.jpg",
+        "alt": "Beyaz tabakta limon dilimleri ve maydanozla sunulmuş zeytinyağlı yaprak sarmalar",
+        "katmanlar": [
+          {
+            "id": "yaprak",
+            "ad": "Asma yaprağı",
+            "tur": "sebze",
+            "konum": {
+              "x": 18,
+              "y": 47
+            },
+            "etiket": "sag",
+            "malzemeler": [
+              "Salamura asma yaprağı"
+            ],
+            "aciklama": "İnce ve tüysüz yapraklar sarmayı yumuşak ve düzgün yapar.",
+            "tarihNotu": "Ege'de yapraklar bahar aylarında genç asmalardan toplanır."
+          },
+          {
+            "id": "ic",
+            "ad": "Baharatlı iç",
+            "tur": "hamur",
+            "konum": {
+              "x": 58,
+              "y": 72
+            },
+            "etiket": "sol",
+            "malzemeler": [
+              "Pirinç",
+              "Soğan",
+              "Kuş üzümü",
+              "Dolmalık fıstık",
+              "Nane"
+            ],
+            "aciklama": "Pirinç pişerken şişer; bu yüzden yaprağa az iç konur.",
+            "tarihNotu": "Kuş üzümü ve fıstık, Osmanlı mutfağından kalan bir alışkanlıktır."
+          },
+          {
+            "id": "limon",
+            "ad": "Limon",
+            "tur": "sebze",
+            "konum": {
+              "x": 78,
+              "y": 57
+            },
+            "etiket": "sol",
+            "malzemeler": [
+              "Limon"
+            ],
+            "aciklama": "Pişirme suyuna ve servise eklenen limon yağı dengeler.",
+            "tarihNotu": "Sarma her zaman soğuk ve limonla yenir."
+          },
+          {
+            "id": "maydanoz",
+            "ad": "Maydanoz",
+            "tur": "sebze",
+            "konum": {
+              "x": 70,
+              "y": 37
+            },
+            "etiket": "sol",
+            "malzemeler": [
+              "Maydanoz"
+            ],
+            "aciklama": "Servis tabağına konan maydanoz renk katar.",
+            "tarihNotu": "Ege mutfağında ot ve yeşillik neredeyse her tabağa eşlik eder."
+          }
+        ]
+      },
+      "eslesme": {
+        "icecek": "Ayran",
+        "yanina": "Sarımsaklı yoğurt"
+      },
+      "vikipedi": "Yaprak_sarma",
+      "kaynaklar": [
+        {
+          "baslik": "Vikipedi: Yaprak sarma",
+          "url": "https://tr.wikipedia.org/wiki/Yaprak_sarma"
+        }
+      ]
+    },
+    {
+      "id": "boyoz",
+      "ad": "İzmir Boyozu",
+      "digerAdlari": [
+        "Boyoz"
+      ],
+      "kategori": "Kahvaltılık",
+      "bolge": "ege",
+      "il": "İzmir",
+      "donem": "15. yüzyıl sonu",
+      "cografiIsaret": null,
+      "oneCikan": false,
+      "zorluk": 4,
+      "sure": {
+        "hazirlikDk": 180,
+        "pismeDk": 25
+      },
+      "porsiyon": 10,
+      "etiketler": [
+        "hamur",
+        "tahin",
+        "sokak lezzeti"
+      ],
+      "ozet": "Tahin ve yağla katlanan hamurun fırında kat kat kabardığı, haşlanmış yumurtayla yenen İzmir kahvaltısı.",
+      "tarihce": [
+        {
+          "donem": "15. yüzyıl sonu",
+          "metin": "İspanya'dan sürülüp Osmanlı topraklarına yerleşen Sefarad Yahudileri, boyozu İzmir'e getirdi."
+        },
+        {
+          "donem": "Günümüz",
+          "metin": "Boyoz bugün İzmir'in simgesi sayılır; şehrin dışında aynı lezzeti bulmanın zor olduğu söylenir."
+        }
+      ],
+      "kulturelHikaye": {
+        "baslik": "Boyoz, yumurta, çay",
+        "metin": "İzmir'de sabahın klasiği; fırından yeni çıkmış boyoz, haşlanmış yumurta ve bir bardak çaydır.",
+        "gelenek": "Hamur, yağda saatlerce dinlendirilir; boyozun katmanları bu sabırdan gelir."
+      },
+      "malzemeler": [
+        {
+          "ad": "Un",
+          "miktar": 500,
+          "birim": "g",
+          "grup": "hamur"
+        },
+        {
+          "ad": "Ayçiçek yağı",
+          "miktar": 1,
+          "birim": "su bardağı",
+          "grup": "sos"
+        },
+        {
+          "ad": "Tahin",
+          "miktar": 3,
+          "birim": "yemek kaşığı",
+          "grup": "sos"
+        },
+        {
+          "ad": "Tuz",
+          "miktar": 1,
+          "birim": "çay kaşığı",
+          "grup": "baharat"
+        },
+        {
+          "ad": "Haşlanmış yumurta",
+          "miktar": 5,
+          "birim": "adet",
+          "grup": "sut"
+        }
+      ],
+      "yapilisOzu": [
+        "Un, su ve tuzla yumuşak bir hamur yoğrulur.",
+        "Hamur bezelere ayrılıp yağın içinde saatlerce dinlendirilir.",
+        "Her beze incecik açılır, tahin sürülüp rulo yapılır.",
+        "Rulolar yuvarlanarak top şekli verilir.",
+        "Yüksek ısıda kızarıp kabarana kadar pişirilir."
+      ],
+      "tabak": {
+        "gorsel": "img/yemekler/boyoz.jpg",
+        "alt": "Üst üste dizilmiş, kat kat kabarmış altın renkli üç İzmir boyozu",
+        "katmanlar": [
+          {
+            "id": "kabuk",
+            "ad": "Kızarık kabuk",
+            "tur": "hamur",
+            "konum": {
+              "x": 60,
+              "y": 15
+            },
+            "etiket": "sol",
+            "malzemeler": [
+              "Hamur",
+              "Yağ"
+            ],
+            "aciklama": "Yüksek ısıda pişen hamurun dışı çıtır, içi yumuşak kalır.",
+            "tarihNotu": "Boyozcular fırını sabahın erken saatlerinde yakar."
+          },
+          {
+            "id": "katlar",
+            "ad": "İnce katlar",
+            "tur": "hamur",
+            "konum": {
+              "x": 30,
+              "y": 58
+            },
+            "etiket": "sag",
+            "malzemeler": [
+              "Un",
+              "Su",
+              "Ayçiçek yağı"
+            ],
+            "aciklama": "Yağda dinlenen hamur kağıt inceliğinde açılır ve kat kat kabarır.",
+            "tarihNotu": "Bu teknik Sefarad mutfağından kalan bir mirastır."
+          },
+          {
+            "id": "tahin",
+            "ad": "Tahin",
+            "tur": "sos",
+            "konum": {
+              "x": 72,
+              "y": 84
+            },
+            "etiket": "sol",
+            "malzemeler": [
+              "Tahin"
+            ],
+            "aciklama": "Katların arasına sürülen tahin, boyoza kendine has kokusunu verir.",
+            "tarihNotu": "Tahin, katların birbirine yapışmasını da engeller."
+          }
+        ]
+      },
+      "eslesme": {
+        "icecek": "Çay",
+        "yanina": "Haşlanmış yumurta"
+      },
+      "vikipedi": "Boyoz",
+      "kaynaklar": [
+        {
+          "baslik": "Vikipedi: Boyoz",
+          "url": "https://tr.wikipedia.org/wiki/Boyoz"
+        }
+      ]
+    },
+    {
+      "id": "karalahana-corbasi",
+      "ad": "Karalahana Çorbası",
+      "digerAdlari": [
+        "Pancar çorbası"
+      ],
+      "kategori": "Çorba",
+      "bolge": "karadeniz",
+      "il": "Trabzon ve Rize",
+      "donem": "Geleneksel",
+      "cografiIsaret": null,
+      "oneCikan": false,
+      "zorluk": 2,
+      "sure": {
+        "hazirlikDk": 20,
+        "pismeDk": 60
+      },
+      "porsiyon": 6,
+      "etiketler": [
+        "karalahana",
+        "barbunya",
+        "mısır"
+      ],
+      "ozet": "Karalahana, barbunya ve mısırın ağır ateşte birlikte piştiği, Karadeniz kışlarının sıcak ve doyurucu çorbası.",
+      "tarihce": [
+        {
+          "donem": "Geleneksel",
+          "metin": "Karadeniz'in nemli ikliminde kolayca yetişen karalahana, kış boyunca bahçeden eksik olmadı ve mutfağın temel sebzesi oldu."
+        },
+        {
+          "donem": "Günümüz",
+          "metin": "Yörede 'pancar' diye anılan karalahana, çorbadan sarmaya pek çok yemekte kullanılmaya devam ediyor."
+        }
+      ],
+      "kulturelHikaye": {
+        "baslik": "Pancar ve mısır",
+        "metin": "Karadeniz'de karalahanaya pancar denir. Çorbaya giren mısır, yörenin mısır ekmeği kültürünün bir parçasıdır.",
+        "gelenek": "Çorba ilk günden çok ertesi gün, ısıtılınca daha lezzetli bulunur."
+      },
+      "malzemeler": [
+        {
+          "ad": "Karalahana",
+          "miktar": 1,
+          "birim": "demet",
+          "grup": "sebze"
+        },
+        {
+          "ad": "Haşlanmış barbunya",
+          "miktar": 1,
+          "birim": "su bardağı",
+          "grup": "sebze"
+        },
+        {
+          "ad": "Mısır tanesi ya da yarması",
+          "miktar": 1,
+          "birim": "su bardağı",
+          "grup": "hamur"
+        },
+        {
+          "ad": "Kuru soğan",
+          "miktar": 1,
+          "birim": "adet",
+          "grup": "sebze"
+        },
+        {
+          "ad": "Tereyağı",
+          "miktar": 2,
+          "birim": "yemek kaşığı",
+          "grup": "sut"
+        },
+        {
+          "ad": "Pul biber",
+          "miktar": 1,
+          "birim": "çay kaşığı",
+          "grup": "baharat"
+        }
+      ],
+      "yapilisOzu": [
+        "Karalahana yıkanıp kalın sapları ayıklanır ve doğranır.",
+        "Soğan tereyağında kavrulur, pul biber eklenir.",
+        "Karalahana ve mısır eklenip su ile kaynatılır.",
+        "Haşlanmış barbunya eklenir.",
+        "Sebzeler yumuşayana kadar kısık ateşte pişirilir."
+      ],
+      "tabak": {
+        "gorsel": "img/yemekler/karalahana-corbasi.jpg",
+        "alt": "Beyaz kasede barbunya ve mısır taneli, bol karalahanalı Karadeniz çorbası",
+        "katmanlar": [
+          {
+            "id": "karalahana",
+            "ad": "Karalahana",
+            "tur": "sebze",
+            "konum": {
+              "x": 24,
+              "y": 64
+            },
+            "etiket": "sag",
+            "malzemeler": [
+              "Karalahana"
+            ],
+            "aciklama": "Uzun pişen karalahana yumuşar ama rengini ve dokusunu korur.",
+            "tarihNotu": "Karadeniz'de karalahana hemen her bahçede yetiştirilir."
+          },
+          {
+            "id": "barbunya",
+            "ad": "Barbunya",
+            "tur": "sebze",
+            "konum": {
+              "x": 42,
+              "y": 50
+            },
+            "etiket": "sag",
+            "malzemeler": [
+              "Barbunya"
+            ],
+            "aciklama": "Barbunya çorbayı doyurucu yapar ve suyunu koyulaştırır.",
+            "tarihNotu": "Kuru fasulye çeşitleri kış için kurutulup saklanırdı."
+          },
+          {
+            "id": "misir",
+            "ad": "Mısır",
+            "tur": "hamur",
+            "konum": {
+              "x": 57,
+              "y": 60
+            },
+            "etiket": "sol",
+            "malzemeler": [
+              "Mısır tanesi"
+            ],
+            "aciklama": "Mısır çorbaya hafif bir tatlılık katar.",
+            "tarihNotu": "Mısır, Karadeniz'in buğdayı sayılır."
+          },
+          {
+            "id": "pul-biber",
+            "ad": "Pul biber ve tereyağı",
+            "tur": "baharat",
+            "konum": {
+              "x": 55,
+              "y": 32
+            },
+            "etiket": "sol",
+            "malzemeler": [
+              "Pul biber",
+              "Tereyağı"
+            ],
+            "aciklama": "Tereyağında kızdırılan pul biber suya rengini verir.",
+            "tarihNotu": "Bazı evlerde çorbaya pişmiş et ya da kemik suyu da eklenir."
+          }
+        ]
+      },
+      "eslesme": {
+        "icecek": "Ayran",
+        "yanina": "Mısır ekmeği"
+      },
+      "vikipedi": "Karalahana_çorbası",
+      "kaynaklar": [
+        {
+          "baslik": "Vikipedi: Karalahana çorbası",
+          "url": "https://tr.wikipedia.org/wiki/Karalahana_çorbası"
         }
       ]
     }
