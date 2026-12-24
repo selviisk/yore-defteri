@@ -2230,7 +2230,11 @@
       ],
       "tabak": {
         "gorsel": "img/yemekler/yuvalama.jpg",
-        "alt": "Bakır kasede minik köfteler, kuşbaşı et ve nohutla yoğurtlu yuvalama, üzerinde naneli yağ",
+        "alt": "Metal kâsede minik köfteler, et parçaları ve nohutla yoğurtlu yuvalama, üzerinde naneli yağ",
+        "kaynak": {
+          "metin": "Fotoğraf: E4024, Wikimedia Commons · CC BY-SA 4.0 (kırpıldı, ışığı ayarlandı)",
+          "adres": "https://commons.wikimedia.org/wiki/File:Yuvalama_(half_a_portion).jpg"
+        },
         "katmanlar": [
           {
             "id": "yogurt",
@@ -2238,7 +2242,7 @@
             "tur": "sut",
             "konum": {
               "x": 20,
-              "y": 62
+              "y": 42
             },
             "etiket": "sag",
             "malzemeler": [
@@ -2254,10 +2258,10 @@
             "ad": "Minik köfteler",
             "tur": "hamur",
             "konum": {
-              "x": 45,
-              "y": 48
+              "x": 70,
+              "y": 73
             },
-            "etiket": "sag",
+            "etiket": "sol",
             "malzemeler": [
               "Pirinç unu",
               "Kıyma",
@@ -2271,8 +2275,8 @@
             "ad": "Kuşbaşı kuzu eti",
             "tur": "et",
             "konum": {
-              "x": 60,
-              "y": 33
+              "x": 61,
+              "y": 42
             },
             "etiket": "sag",
             "malzemeler": [
@@ -2286,10 +2290,10 @@
             "ad": "Nohut",
             "tur": "sebze",
             "konum": {
-              "x": 80,
+              "x": 24,
               "y": 70
             },
-            "etiket": "sol",
+            "etiket": "sag",
             "malzemeler": [
               "Haşlanmış nohut"
             ],
@@ -2301,8 +2305,8 @@
             "ad": "Naneli tereyağı",
             "tur": "baharat",
             "konum": {
-              "x": 32,
-              "y": 22
+              "x": 46,
+              "y": 29
             },
             "etiket": "sag",
             "malzemeler": [

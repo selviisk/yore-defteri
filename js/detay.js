@@ -167,6 +167,17 @@ function xrayBolumuOlustur(yemek, veri) {
     xrayKutusu.appendChild(sahne);
   }
 
+  // Lisansı gereği kaynağı belirtilmesi gereken fotoğraflar
+  if (yemek.tabak.kaynak) {
+    const kaynak = elemanOlustur("p", "etiket ansiklopedi__kaynak");
+    const baglanti = elemanOlustur("a", null, yemek.tabak.kaynak.metin);
+    baglanti.href = yemek.tabak.kaynak.adres;
+    baglanti.target = "_blank";
+    baglanti.rel = "noopener noreferrer";
+    kaynak.appendChild(baglanti);
+    kap.appendChild(kaynak);
+  }
+
   bolum.appendChild(kap);
   return bolum;
 }
