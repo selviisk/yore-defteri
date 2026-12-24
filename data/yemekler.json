@@ -1319,15 +1319,15 @@
       ],
       "tabak": {
         "gorsel": "img/yemekler/adana-kebap.jpg",
-        "alt": "Lavaş üzerinde iki şiş Adana kebabı, közlenmiş domates, kırmızı soğan, maydanoz ve limonla",
+        "alt": "Lavaş üzerinde iki şiş Adana kebabı, sumaklı kırmızı soğan, közlenmiş domates ve biber, maydanozla",
         "katmanlar": [
           {
             "id": "kebap",
             "ad": "Zırh kıyması kebap",
             "tur": "et",
             "konum": {
-              "x": 55,
-              "y": 48
+              "x": 60,
+              "y": 40
             },
             "etiket": "sag",
             "malzemeler": [
@@ -1344,7 +1344,7 @@
             "ad": "Lavaş",
             "tur": "hamur",
             "konum": {
-              "x": 25,
+              "x": 10,
               "y": 85
             },
             "etiket": "sag",
@@ -1361,8 +1361,8 @@
             "ad": "Kırmızı soğan",
             "tur": "sebze",
             "konum": {
-              "x": 55,
-              "y": 25
+              "x": 42,
+              "y": 74
             },
             "etiket": "sag",
             "malzemeler": [
@@ -1370,7 +1370,7 @@
               "Sumak",
               "Maydanoz"
             ],
-            "aciklama": "Közlenmiş ya da sumakla ovulmuş soğan kebabın yanında gelir.",
+            "aciklama": "Sumakla ovulmuş soğan kebabın yanında gelir.",
             "tarihNotu": "Sumaklı soğan, Çukurova kebap sofrasının değişmez eşlikçisidir."
           },
           {
@@ -1378,8 +1378,8 @@
             "ad": "Közlenmiş domates",
             "tur": "sebze",
             "konum": {
-              "x": 8,
-              "y": 42
+              "x": 20,
+              "y": 14
             },
             "etiket": "sag",
             "malzemeler": [
