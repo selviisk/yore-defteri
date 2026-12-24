@@ -67,6 +67,11 @@ async function veriyiYukle() {
   if (veriOnbellegi) {
     return veriOnbellegi;
   }
+  // Dosya çift tıklanarak açıldığında (file://) tarayıcı fetch'i engeller; yedek kopya kullanılır.
+  if (window.location.protocol === "file:") {
+    veriOnbellegi = await yedekVeriyiYukle();
+    return veriOnbellegi;
+  }
   const yanit = await fetch(VERI_ADRESI);
   if (!yanit.ok) {
     throw new Error("Veri dosyası okunamadı (HTTP " + yanit.status + ")");
@@ -272,3 +277,16 @@ document.addEventListener("DOMContentLoaded", () => {
     alan.textContent = new Date().getFullYear();
   });
 });
+
+/* ---------- Yedek veri (site sunucusuz açıldığında) ---------- */
+
+// data/yemekler-yedek.js, yemekler.json ile aynı veriyi window.YEDEK_VERI olarak tanımlar.
+function yedekVeriyiYukle() {
+  return new Promise((tamam, hata) => {
+    const betik = document.createElement("script");
+    betik.src = "data/yemekler-yedek.js";
+    betik.addEventListener("load", () => tamam(window.YEDEK_VERI));
+    betik.addEventListener("error", () => hata(new Error("Yedek veri dosyası okunamadı")));
+    document.head.appendChild(betik);
+  });
+}

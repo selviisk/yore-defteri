@@ -32,10 +32,10 @@ Proje geliştikçe diğer yöresel yemekler de eklenecek ve site daha da genişl
 |---|---|
 | Ortak gezinme menüsü | Beş HTML dosyasının hepsinde, 26. satır |
 | `header`, `nav`, `main`, `section`, `footer` | `index.html`: 18, 26, 65, 66 ve 137. satırlar |
-| `article` | `js/ortak.js`, 170. satır (yemek kartı); `js/detay.js`, 193. satır (tarihçe) |
+| `article` | `js/ortak.js`, 175. satır (yemek kartı); `js/detay.js`, 193. satır (tarihçe) |
 | `meta viewport` | Beş HTML dosyasının hepsinde, 5. satır |
 | Doğrulama nitelikleri olan form | `iletisim.html`, 124. satır; `required` ve `minlength` 128, `type="email"` 134. satır |
-| Görsellerde alt metni | `js/ortak.js`, 155. satır; metinler `data/yemekler.json` içinde |
+| Görsellerde alt metni | `js/ortak.js`, 160. satır; metinler `data/yemekler.json` içinde |
 
 ### CSS
 
@@ -46,7 +46,7 @@ Proje geliştikçe diğer yöresel yemekler de eklenecek ve site daha da genişl
 | Grid | `css/style.css`, 1502. satır (yemek kartları) ve 2035. satır (bölge haritası) |
 | Flexbox | `css/style.css`, 314. satır (menü) |
 | Kırılma noktaları | `css/style.css`, 2628. satır (640 piksel) ve 2692. satır (1024 piksel) |
-| Mobilde açılıp kapanan menü | `css/style.css`, 490 ve 509. satırlar; `js/ortak.js`, 250. satır |
+| Mobilde açılıp kapanan menü | `css/style.css`, 490 ve 509. satırlar; `js/ortak.js`, 255. satır |
 | Geçiş ve animasyon | `css/style.css`, 235. satır (`transition`) ve 2552. satırdan itibaren (`@keyframes`) |
 | `:hover` ve `:focus` durumları | `css/style.css`, 238. satır (`:hover`) ve 157. satır (`:focus-visible`) |
 
@@ -54,17 +54,17 @@ Proje geliştikçe diğer yöresel yemekler de eklenecek ve site daha da genişl
 
 | Gereksinim | Yer |
 |---|---|
-| `addEventListener` ile farklı olaylar | `click`: `js/ortak.js` 250; `submit`: `js/form.js` 67; `input`: `js/katalog.js` 76; `change`: `js/katalog.js` 81; `keydown`: `js/xray.js` 100 |
-| `createElement` ile dinamik öğeler | `js/ortak.js`, 81. satır (yardımcı fonksiyon) ve 169. satır (yemek kartı) |
+| `addEventListener` ile farklı olaylar | `click`: `js/ortak.js` 255; `submit`: `js/form.js` 67; `input`: `js/katalog.js` 76; `change`: `js/katalog.js` 81; `keydown`: `js/xray.js` 100 |
+| `createElement` ile dinamik öğeler | `js/ortak.js`, 86. satır (yardımcı fonksiyon) ve 174. satır (yemek kartı) |
 | Arama ve filtreleme | `js/katalog.js`, 198. satır |
-| `classList` ile görünüm değiştirme | `js/ortak.js`, 24. satır (tema) ve 251. satır (menü) |
+| `classList` ile görünüm değiştirme | `js/ortak.js`, 24. satır (tema) ve 256. satır (menü) |
 | `fetch` ve `async/await` | `js/ortak.js`, 66. satır (yerel JSON); `js/detay.js`, 310. satır (Vikipedi) |
-| Yükleniyor ve hata durumları | `js/ortak.js`, 93. satır; kullanımı `js/katalog.js`, 34 ve 40. satırlar |
-| `localStorage` | Tema: `js/ortak.js` 42; favoriler: `js/ortak.js` 131; form taslağı: `js/form.js` 197 |
+| Yükleniyor ve hata durumları | `js/ortak.js`, 98. satır; kullanımı `js/katalog.js`, 34 ve 40. satırlar |
+| `localStorage` | Tema: `js/ortak.js` 42; favoriler: `js/ortak.js` 136; form taslağı: `js/form.js` 197 |
 | Gönderimde doğrulama (`preventDefault`) | `js/form.js`, 67-68. satırlar |
 | Hata mesajının alanın yanında gösterilmesi | `js/form.js`, 107-111. satırlar |
 | Başarılı gönderimde geri bildirim | `js/form.js`, 92. satır |
-| Kullanıcı girdisinin `textContent` ile yazılması | `js/ortak.js`, 87. satır; `innerHTML` kullanılmadı |
+| Kullanıcı girdisinin `textContent` ile yazılması | `js/ortak.js`, 92. satır; `innerHTML` kullanılmadı |
 
 ## Kullanılan API ve veri
 
@@ -78,7 +78,9 @@ Form bir sunucuya veri göndermez; öneriler yalnızca kullanıcının tarayıc�
 
 ## Yerelde çalıştırma
 
-Veriler `fetch` ile okunduğu için site bir yerel sunucuyla açılmalıdır. VS Code'da Live Server eklentisi kullanılabilir ya da proje klasöründe şu komut çalıştırılabilir:
+Zip dosyası bir klasöre çıkarıldıktan sonra `index.html` çift tıklanarak açılabilir. Tarayıcılar bu durumda `fetch` ile yerel dosya okumayı engellediği için veriler `data/yemekler-yedek.js` dosyasından alınır.
+
+Site yerel sunucuyla da açılabilir; veriler o zaman `fetch` ile `data/yemekler.json` dosyasından okunur. VS Code'da Live Server eklentisi kullanılabilir ya da proje klasöründe şu komut çalıştırılabilir:
 
 ```
 python -m http.server 5500
